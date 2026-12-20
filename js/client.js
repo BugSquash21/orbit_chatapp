@@ -43,6 +43,7 @@ const privateChatPeer = document.getElementById('private-chat-peer');
 const leavePrivateChatButton = document.getElementById('leave-private-chat');
 const chatRoomTitle = document.getElementById('chat-room-title');
 const chatRoomDescription = document.getElementById('chat-room-description');
+const chatHeader = document.querySelector('.chat-header');
 const html = document.documentElement;
 
 const reactionEmojis = ['❤️', '🔥', '😂', '👍', '😮'];
@@ -78,6 +79,27 @@ let selectedAvatar = availableAvatars.includes(storedAvatar) ? storedAvatar : av
 if (window.matchMedia('(max-width: 680px)').matches) {
     privateRoomTools.open = false;
 }
+
+const positionPrivateRoomPanel = () => {
+    if (window.matchMedia('(max-width: 680px)').matches) {
+        const panelTop = Math.ceil(chatHeader.getBoundingClientRect().bottom + 8);
+        privateRoomTools.style.setProperty('--private-room-top', `${panelTop}px`);
+    } else {
+        privateRoomTools.style.removeProperty('--private-room-top');
+    }
+};
+
+privateRoomTools.addEventListener('toggle', () => {
+    if (privateRoomTools.open) {
+        positionPrivateRoomPanel();
+    }
+});
+
+window.addEventListener('resize', () => {
+    if (privateRoomTools.open) {
+        positionPrivateRoomPanel();
+    }
+});
 
 const selectAvatar = (avatar) => {
     selectedAvatar = avatar;
