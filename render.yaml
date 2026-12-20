@@ -1,0 +1,18 @@
+services:
+  - type: web
+    name: orbit-chat
+    runtime: node
+    plan: free
+    rootDir: nodeServer
+    buildCommand: npm ci
+    startCommand: npm start
+    healthCheckPath: /health
+    buildFilter:
+      paths:
+        - nodeServer/**
+        - index.html
+        - style.css
+        - js/**
+    envVars:
+      - key: NODE_ENV
+        value: production
