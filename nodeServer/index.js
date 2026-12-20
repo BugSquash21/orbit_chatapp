@@ -9,7 +9,8 @@ const staticFiles = new Map([
   ['/', ['index.html', 'text/html; charset=utf-8']],
   ['/index.html', ['index.html', 'text/html; charset=utf-8']],
   ['/style.css', ['style.css', 'text/css; charset=utf-8']],
-  ['/js/client.js', ['js/client.js', 'text/javascript; charset=utf-8']]
+  ['/js/client.js', ['js/client.js', 'text/javascript; charset=utf-8']],
+  ['/googled79306d790f64cff.html', ['googled79306d790f64cff.html', 'text/html; charset=utf-8']]
 ]);
 const localOrigins = ['http://localhost:5500', 'http://127.0.0.1:5500'];
 const allowedOrigins = [...localOrigins, process.env.APP_ORIGIN].filter(Boolean);

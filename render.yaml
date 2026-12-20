@@ -13,6 +13,7 @@ services:
         - index.html
         - style.css
         - js/**
+        - googled79306d790f64cff.html
     envVars:
       - key: NODE_ENV
         value: production
