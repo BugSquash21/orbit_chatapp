@@ -35,7 +35,7 @@
                 <span class="room-indicator" aria-hidden="true"></span>
             </button>
 
-            <details class="private-room-tools" id="private-room-tools" open>
+            <details class="private-room-tools" id="private-room-tools" hidden>
                 <summary class="private-room-summary">
                     <span>Private</span>
                     <span class="private-room-chevron" aria-hidden="true">⌄</span>
@@ -171,7 +171,7 @@
             <h2 id="join-title">Come on in.</h2>
             <p class="join-copy">Pick a name and make yourself at home.</p>
             <label for="nameInp">Your name</label>
-            <input id="nameInp" name="name" type="text" maxlength="32" placeholder="e.g. Alex" autocomplete="nickname" required>
+            <input id="nameInp" name="name" type="text" maxlength="32" placeholder="e.g. Alex" autocomplete="nickname" autofocus required>
             <section class="avatar-picker" aria-labelledby="avatar-picker-title">
                 <h3 id="avatar-picker-title">Pick your vibe</h3>
                 <div class="avatar-options" role="group" aria-label="Choose your avatar">

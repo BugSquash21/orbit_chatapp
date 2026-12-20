@@ -3340,6 +3340,28 @@ html[data-theme] .suggestion-option {
 }
 
 @media (max-width: 680px) {
+    .chat-header {
+        min-height: 64px;
+        gap: 8px;
+        padding: 8px 12px;
+    }
+
+    .room-title-row {
+        gap: 5px;
+    }
+
+    html[data-theme] .room-title-row h1 {
+        font-size: 16px;
+    }
+
+    html[data-theme] .room-heading p {
+        display: none;
+    }
+
+    .header-actions {
+        gap: 6px;
+    }
+
     .sidebar {
         overflow: visible;
     }
@@ -3406,6 +3428,10 @@ html[data-theme] .suggestion-option {
 }
 
 @media (max-width: 380px) {
+    .presence-stack {
+        display: none;
+    }
+
     html[data-theme] .brand {
         gap: 5px;
         font-size: 20px;

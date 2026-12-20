@@ -759,6 +759,7 @@ joinForm.addEventListener('submit', (event) => {
         userAvatar.classList.add('has-picked-avatar');
         setAvatarColor(userAvatar, name);
         joinOverlay.classList.add('is-hidden');
+        privateRoomTools.hidden = false;
         setConnectionStatus(socket.connected);
         if (socket.connected) {
             socket.emit('new-user-joined', name);
